@@ -1,1 +1,1 @@
-echo "Hello, my name is Margaret and I'm a student at UChicago."
+echo "Hello, my name is Margaret." >| intro.txt
